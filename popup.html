@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Page Performance</title>
+  <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+  <h1>Page Load Metrics</h1>
+  <div id="metrics"></div>
+  <div id="filter-container"></div>
+  <div id="main-chart-container">
+    <canvas id="resourceChart"></canvas>
+  </div>
+  <div id="drilldown-chart-container" style="display: none;">
+    <button id="back-button">Back</button>
+    <canvas id="drilldownChart"></canvas>
+    <div id="drilldown-table-container"></div>
+  </div>
+  <script src="chart.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

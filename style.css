@@ -1,0 +1,48 @@
+body {
+  font-family: sans-serif;
+  width: 600px; /* Increased width for the chart */
+  padding: 10px;
+}
+
+h1 {
+  font-size: 1.2em;
+}
+
+#metrics {
+  font-size: 1.1em;
+  margin-bottom: 10px;
+}
+
+#filter-container {
+  margin-bottom: 10px;
+}
+
+#filter-container input {
+  margin-right: 5px;
+}
+
+
+#resourceChart {
+  max-width: 100%;
+  cursor: pointer;
+}
+
+#back-button {
+  margin-top: 10px;
+}
+
+#drilldown-table-container table {
+  width: 100%;
+  margin-top: 15px;
+  border-collapse: collapse;
+}
+
+#drilldown-table-container th, #drilldown-table-container td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+#drilldown-table-container th {
+  background-color: #f2f2f2;
+}
